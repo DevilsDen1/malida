@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MALIDA - Menü</title>
+    <link rel="stylesheet" href="../css/modern-style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-section">
+                <div class="logo-circle">MALIDA</div>
+                <div class="brand-info">
+                    <h1 class="brand-name">MALIDA</h1>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Kategori Navigasyonu -->
+    <nav class="category-nav">
+        <div class="category-container">
+            <a href="../ktgr1/kombolar.html" class="category-btn">
+                <span class="category-icon">
+                    <img src="../svg/combos.svg" alt="Kombolar" width="20" height="20">
+                </span>
+                <span class="category-text">Kombolar</span>
+            </a>
+            <a href="../ktgr2/anayemekler.html" class="category-btn">
+                <span class="category-icon">
+                    <img src="../svg/main-foods.svg" alt="Ana Yemekler" width="20" height="20">
+                </span>
+                <span class="category-text">Ana Yemekler</span>
+            </a>
+            <a href="../ktgr3/citirkovamenu.html" class="category-btn">
+                <span class="category-icon">
+                    <img src="../svg/citir-kova.svg" alt="Çıtır Kova" width="20" height="20">
+                </span>
+                <span class="category-text">Çıtır Kova</span>
+            </a>
+            <a href="../ktgr4/icecekler.html" class="category-btn">
+                <span class="category-icon">
+                    <img src="../svg/drinks.svg" alt="İçecekler" width="20" height="20">
+                </span>
+                <span class="category-text">İçecekler</span>
+            </a>
+            <a href="../ktgr5/tatlilar.html" class="category-btn">
+                <span class="category-icon">
+                    <img src="../svg/tatli.svg" alt="Tatlılar" width="20" height="20">
+                </span>
+                <span class="category-text">Tatlılar</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Ana Sayfa İçerik -->
+    <main class="menu-section">
+        <div class="welcome-section">
+            <h2 class="welcome-title">Kategorilerimiz</h2>
+            <p class="welcome-text">Lütfen yukarıdan bir kategori seçerek menümüzü keşfedin</p>
+        </div>
+        
+        <div class="category-cards">
+            
+            <!-- Kategori Kartları -->
+            <a href="../ktgr1/kombolar.html" class="category-card">
+                <div class="cat-card-image">
+                    <img src="../images/combo-category.jpg" alt="Kombolar" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="cat-card-content">
+                    <h3 class="cat-card-title">KOMBOLAR</h3>
+                    <p class="cat-card-desc">Bento, Tavuk ve Özel Kombo Menüler</p>
+                </div>
+            </a>
+
+            <a href="../ktgr2/anayemekler.html" class="category-card">
+                <div class="cat-card-image">
+                    <img src="../images/yemek-catagory.jpg" alt="Ana Yemekler" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="cat-card-content">
+                    <h3 class="cat-card-title">ANA YEMEKLER</h3>
+                    <p class="cat-card-desc">Sushi, Balık, Wrap ve Izgara Lezzetler</p>
+                </div>
+            </a>
+
+            <a href="../ktgr3/citirkovamenu.html" class="category-card">
+                <div class="cat-card-image">
+                    <img src="../images/citirkova.jpg" alt="Çıtır Kova" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="cat-card-content">
+                    <h3 class="cat-card-title">ÇITIR KIZARTMALAR</h3>
+                    <p class="cat-card-desc">Çıtır Lezzetler ve Özel Menüler</p>
+                </div>
+            </a>
+
+            <a href="../ktgr4/icecekler.html" class="category-card">
+                <div class="cat-card-image">
+                    <img src="../images/icecekler.jpg" alt="İçecekler" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="cat-card-content">
+                    <h3 class="cat-card-title">İÇECEKLER</h3>
+                    <p class="cat-card-desc">Soğuk ve Sıcak İçecekler</p>
+                </div>
+            </a>
+
+            <a href="../ktgr5/tatlilar.html" class="category-card">
+                <div class="cat-card-image">
+                    <img src="../images/tatlilar.jpg" alt="Tatlılar" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="cat-card-content">
+                    <h3 class="cat-card-title">TATLILAR</h3>
+                    <p class="cat-card-desc">Özel Tatlılar ve Dessertler</p>
+                </div>
+            </a>
+
+        </div>
+    </main>
+
+    <script>
+        // Basit animasyon
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.category-card');
+            cards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.1}s`;
+            });
+        });
+    </script>
+</body>
+</html>

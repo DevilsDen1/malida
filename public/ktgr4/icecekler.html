@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İçecekler - Malida</title>
+    <link rel="stylesheet" href="../css/modern-style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <button class="back-btn" onclick="window.history.back()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </button>
+            <div class="logo-section">
+                <div class="logo-circle">Malida</div>
+                <div class="brand-info">
+                    <h1 class="brand-name">İÇECEKLER</h1>
+                    <p class="brand-subtitle">Malida</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menü Grid -->
+    <main class="menu-section">
+        <div class="menu-grid">
+            
+            <div class="menu-card" onclick="openModal('kola')">
+                <div class="card-image">
+                    <img src="../images/kola.jpg" alt="Kola" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">KOLA</h3>
+                    <p class="card-description">Soğuk İçecek - 330ml</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺30</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('ayran')">
+                <div class="card-image">
+                    <img src="../images/ayran.jpg" alt="Ayran" onerror="this.src='../images/placeholder.svg'">
+                    <div class="card-badge">Ev Yapımı</div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">AYRAN</h3>
+                    <p class="card-description">Taze Ev Yapımı Ayran</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺20</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('limonata')">
+                <div class="card-image">
+                    <img src="../images/limonata.jpg" alt="Limonata" onerror="this.src='../images/placeholder.svg'">
+                    <div class="card-badge special">Taze</div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">LİMONATA</h3>
+                    <p class="card-description">Taze Sıkılmış Limonata</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺45</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('su')">
+                <div class="card-image">
+                    <img src="../images/sula.jpg" alt="Su" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">SU</h3>
+                    <p class="card-description">Doğal Kaynak Suyu - 500ml</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺10</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="../javascript/product-modal.js"></script>
+</body>
+</html>

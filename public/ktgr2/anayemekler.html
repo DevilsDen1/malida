@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Yemekler - Malida</title>
+    <link rel="stylesheet" href="../css/modern-style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <button class="back-btn" onclick="window.history.back()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </button>
+            <div class="logo-section">
+                <div class="logo-circle">Malida</div>
+                <div class="brand-info">
+                    <h1 class="brand-name">ANA YEMEKLER</h1>
+                    <p class="brand-subtitle">Malida</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menü Grid -->
+    <main class="menu-section">
+        <div class="menu-grid">
+            
+            <div class="menu-card" onclick="openModal('sushi')">
+                <div class="card-image">
+                    <img src="../images/sushi.jpg" alt="Sushi Set" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">SUSHI SET</h3>
+                    <p class="card-description">Karışık Sushi Tabağı, Wasabi, Zencefil Turşusu ve Soya Sos ile</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺350</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('balikci')">
+                <div class="card-image">
+                    <img src="../images/balikci.jpg" alt="Balıkçı Sepeti" onerror="this.src='../images/placeholder.svg'">
+                    <div class="card-badge premium">Premium</div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">BALIKÇI SEPETİ</h3>
+                    <p class="card-description">Kalamar, Mezgit, Levrek Pane, Laban turpu sosu, Lahana turşusu, Sirke turşusu, Limon</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺675</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('wrap')">
+                <div class="card-image">
+                    <img src="../images/wrap.jpg" alt="Wrap Seti" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">WRAP SETİ</h3>
+                    <p class="card-description">Çeşitli Soslarla Hazırlanmış Karışık Wrap Tabağı</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺280</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('kofte')">
+                <div class="card-image">
+                    <img src="../images/kofte.jpg" alt="Izgara Köfte" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">IZGARA KÖFTE</h3>
+                    <p class="card-description">Özel Baharatlarla Hazırlanmış Köfte, Pilav, Salata</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺250</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="../javascript/product-modal.js"></script>
+</body>
+</html>

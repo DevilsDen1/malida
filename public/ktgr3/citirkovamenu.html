@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çıtır Kova Menü - Malida</title>
+    <link rel="stylesheet" href="../css/modern-style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <button class="back-btn" onclick="window.history.back()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </button>
+            <div class="logo-section">
+                <div class="logo-circle">Malida</div>
+                <div class="brand-info">
+                    <h1 class="brand-name">ÇITIR KOVA</h1>
+                    <p class="brand-subtitle">Malida</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menü Grid -->
+    <main class="menu-section">
+        <div class="menu-grid">
+            <div class="menu-card" onclick="openModal('bento3')">
+                <div class="card-image">
+                    <img src="../images/bento2.jpg" alt="Bento 2" onerror="this.src='../images/placeholder.svg'">
+                    <div class="card-badge special">Özel</div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">BENTO 2  </h3>
+                    <p class="card-description">CalMalidaornia Roll, Sebzeli Noodle, General Tavuk Taneleri, Monk Krisper Taneleri, Wasabi, Zencefil Turşusu, Soya Sos ve Ekşi Krema ile</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺420</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('citirkombo')">
+                <div class="card-image">
+                    <img src="../images/citirkombo.jpg" alt="Çıtır Combo" onerror="this.src='../images/placeholder.svg'">
+                    <div class="card-badge">Popüler</div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">ÇITIR COMBO</h3>
+                    <p class="card-description">Kaşık Patates, Otlu Peynirli Kroket, Cheddarlı Patates Kroket, Con Krisper, Yanında Ekşi Krema ve Campfire Sos</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺385</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('bento1')">
+                <div class="card-image">
+                    <img src="../images/bento1.jpg" alt="Bento 1" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">BENTO 1</h3>
+                    <p class="card-description">Yarım porsiyon CalMalidaornia Roll, Yarım Porsiyon General Soslu Tavuk, Sebzeli Noodle, Yanında Edamame, Zencefil Turşusu Ve Wasabi</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺300</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('balikci')">
+                <div class="card-image">
+                    <img src="../images/balikci.jpg" alt="Balıkçı Sepeti" onerror="this.src='../images/placeholder.svg'">
+                    <div class="card-badge premium">Premium</div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">BALIKÇI SEPETİ</h3>
+                    <p class="card-description">Kalamar, Mezgit, Levrek Pane, Laban turpu sosu, Lahana turşusu, Sirke turşusu, Limon</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺675</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('tavukkombo')">
+                <div class="card-image">
+                    <img src="../images/tavukkombo.jpg" alt="Tavuk Combo" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">TAVUK COMBO</h3>
+                    <p class="card-description">Monk Krisper, Con Krisper, Bomb Krisper, Baharatlı Aioli Sos, Yanında Ekşi Krema</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺395</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('sushi')">
+                <div class="card-image">
+                    <img src="../images/sushi.jpg" alt="Sushi" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">SUSHI SET</h3>
+                    <p class="card-description">Karışık Sushi Tabağı, Wasabi, Zencefil Turşusu ve Soya Sos ile</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺350</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card" onclick="openModal('wrap')">
+                <div class="card-image">
+                    <img src="../images/wrap.jpg" alt="Wrap Set" onerror="this.src='../images/placeholder.svg'">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">WRAP SETİ</h3>
+                    <p class="card-description">Çeşitli Soslarla Hazırlanmış Karışık Wrap Tabağı</p>
+                    <div class="card-footer">
+                        <span class="card-price">₺280</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="../javascript/product-modal.js"></script>
+</body>
+</html>
