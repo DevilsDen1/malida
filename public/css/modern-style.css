@@ -7,15 +7,21 @@
 }
 
 :root {
-    --primary-color: #1a1a1a;
-    --text-dark: #1a1a1a;
+    --primary-color: #0a3d3d;
+    --primary-dark: #062828;
+    --primary-light: #0f5252;
+    --accent-gold: #c9a961;
+    --accent-cream: #e8d5b7;
+    --text-dark: #2c2c2c;
     --text-light: #666;
     --text-muted: #999;
     --border-light: #e5e5e5;
     --bg-white: #ffffff;
-    --bg-light: #f8f8f8;
-    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
-    --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.08);
+    --bg-light: #fafafa;
+    --bg-cream: #f9f5f0;
+    --shadow-sm: 0 1px 3px rgba(10, 61, 61, 0.08);
+    --shadow-md: 0 2px 8px rgba(10, 61, 61, 0.12);
+    --shadow-hover: 0 4px 12px rgba(10, 61, 61, 0.15);
     --transition: all 0.2s ease;
 }
 
@@ -46,23 +52,32 @@ body {
     display: flex;
     align-items: center;
     gap: 16px;
+    background: linear-gradient(135deg, #f9f5f0 0%, #e8d5b7 100%);
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: 2px solid #c9a961;
+    box-shadow: 0 2px 8px rgba(10, 61, 61, 0.1);
 }
 
 .back-btn {
-    background: none;
-    border: none;
-    color: var(--text-dark);
+    background: white;
+    border: 1px solid var(--accent-gold);
+    color: var(--primary-color);
     cursor: pointer;
     padding: 8px;
     display: flex;
     align-items: center;
     justify-content: center;
     transition: var(--transition);
-    border-radius: 6px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(10, 61, 61, 0.1);
 }
 
 .back-btn:hover {
-    background: var(--bg-light);
+    background: var(--primary-color);
+    color: var(--accent-cream);
+    border-color: var(--primary-color);
+    transform: translateX(-2px);
 }
 
 .back-btn svg {
@@ -73,15 +88,19 @@ body {
 .logo-circle {
     width: 56px;
     height: 56px;
-    background: var(--primary-color);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 11px;
-    font-weight: 700;
-    color: white;
-    letter-spacing: 0.5px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(10, 61, 61, 0.15);
+    border: 2px solid var(--accent-gold);
+}
+
+.logo-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .brand-info {
@@ -91,18 +110,20 @@ body {
 
 .brand-name {
     font-size: 22px;
-    font-weight: 600;
-    color: var(--text-dark);
-    letter-spacing: -0.5px;
+    font-weight: 700;
+    color: var(--primary-color);
+    letter-spacing: 0.5px;
     line-height: 1;
     margin-bottom: 4px;
+    text-transform: uppercase;
 }
 
 .brand-subtitle {
     font-size: 13px;
-    color: var(--text-light);
-    font-weight: 400;
+    color: var(--primary-dark);
+    font-weight: 500;
     letter-spacing: 0.5px;
+    font-style: italic;
 }
 
 /* Category Navigation */
@@ -145,13 +166,15 @@ body {
 }
 
 .category-btn:hover {
-    background: var(--bg-light);
-    border-color: var(--text-dark);
+    background: var(--bg-cream);
+    border-color: var(--primary-color);
+    transform: translateY(-1px);
 }
 
 .category-btn.active {
     background: var(--primary-color);
     border-color: var(--primary-color);
+    box-shadow: 0 2px 8px rgba(10, 61, 61, 0.25);
 }
 
 .category-icon {
@@ -221,8 +244,9 @@ body {
 }
 
 .category-card:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--accent-gold);
 }
 
 .cat-card-image {
@@ -280,8 +304,9 @@ body {
 }
 
 .menu-card:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--accent-gold);
 }
 
 .card-image {
@@ -308,23 +333,26 @@ body {
     top: 12px;
     right: 12px;
     background: var(--primary-color);
-    color: white;
+    color: var(--accent-cream);
     padding: 6px 12px;
     border-radius: 6px;
     font-size: 11px;
     font-weight: 600;
     letter-spacing: 0.3px;
     text-transform: uppercase;
+    box-shadow: 0 2px 6px rgba(10, 61, 61, 0.3);
 }
 
 .card-badge.special {
-    background: #ffd700;
-    color: var(--text-dark);
+    background: var(--accent-gold);
+    color: var(--primary-dark);
+    box-shadow: 0 2px 6px rgba(201, 169, 97, 0.4);
 }
 
 .card-badge.premium {
-    background: #1a1a1a;
-    color: white;
+    background: var(--primary-dark);
+    color: var(--accent-gold);
+    box-shadow: 0 2px 6px rgba(8, 56, 56, 0.4);
 }
 
 .card-content {
@@ -363,7 +391,7 @@ body {
 
 .card-btn {
     background: var(--primary-color);
-    color: white;
+    color: var(--accent-cream);
     border: none;
     padding: 10px 20px;
     border-radius: 6px;
@@ -374,7 +402,8 @@ body {
 }
 
 .card-btn:hover {
-    background: #333;
+    background: var(--primary-dark);
+    box-shadow: 0 2px 8px rgba(10, 61, 61, 0.3);
 }
 
 .card-btn:active {
@@ -613,7 +642,7 @@ body {
     width: 20px;
     height: 20px;
     background: var(--primary-color);
-    color: white;
+    color: var(--accent-cream);
     border-radius: 50%;
     font-size: 10px;
     font-weight: 600;
@@ -626,10 +655,14 @@ body {
         padding: 16px 20px;
     }
 
+    .logo-section {
+        padding: 10px 16px;
+        gap: 12px;
+    }
+
     .logo-circle {
         width: 48px;
         height: 48px;
-        font-size: 9px;
     }
 
     .brand-name {
@@ -713,10 +746,16 @@ body {
 }
 
 @media (max-width: 480px) {
+    .logo-section {
+        padding: 8px 12px;
+        gap: 10px;
+        border-width: 1.5px;
+    }
+
     .logo-circle {
         width: 44px;
         height: 44px;
-        font-size: 8px;
+        border-width: 1.5px;
     }
 
     .brand-name {

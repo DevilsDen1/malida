@@ -30,7 +30,7 @@ const productData = {
     },
     'su': {
         name: 'SU',
-        image: '../images/su.jpg',
+        image: '../images/sula.jpg',
         price: '₺10',
         description: 'Doğal kaynak suyu',
         ingredients: ['500ml Kaynak Suyu'],
@@ -56,8 +56,8 @@ const productData = {
         note: 'Tüm gıda ürünlerinde çapraz bulaşmadan kaynaklı alerjenlerin ürün bulunabilir.'
     },
     'bento3': {
-        name: 'BENTO 3',
-        image: '../images/bento3.jpg',
+        name: 'BENTO 2',
+        image: '../images/bento2.jpg',
         price: '₺420',
         description: 'Zengin içeriği ile doyurucu ve lezzetli bir seçim',
         ingredients: [
@@ -170,7 +170,7 @@ const productData = {
     // TATLILAR
     'tiramisu': {
         name: 'TİRAMİSU',
-        image: '../images/tiramisu.jpg',
+        image: '../images/tiramisular.jpg',
         price: '₺85',
         description: 'İtalyan usulü ev yapımı tiramisu',
         ingredients: [
